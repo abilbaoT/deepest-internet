@@ -109,20 +109,20 @@ def build_typst_source(meta: dict) -> str:
   margin: (top: 2.2cm, bottom: 2.2cm, left: 2cm, right: 2cm),
   header: context {{
     if counter(page).get().first() > 1 [
-      #set text(font: "Georgia", size: 8pt, fill: rgb("#7d756c"), style: "italic")
+      #set text(font: ("Georgia", "Liberation Serif", "DejaVu Serif"), size: 8pt, fill: rgb("#7d756c"), style: "italic")
       #smallcaps[{domain}] #h(1fr) Semilla: {seed}
       #v(2pt)
       #line(length: 100%, stroke: 0.4pt + rgb("#dcd4c6"))
     ]
   }},
   footer: context [
-    #set text(font: "Georgia", size: 8.5pt, fill: rgb("#7d756c"))
+    #set text(font: ("Georgia", "Liberation Serif", "DejaVu Serif"), size: 8.5pt, fill: rgb("#7d756c"))
     #align(center)[— #counter(page).display("1") —]
   ]
 )
 
 #set text(
-  font: "Georgia",
+  font: ("Georgia", "Liberation Serif", "DejaVu Serif"),
   size: 10.2pt,
   fill: rgb("#1d1b18"),
   lang: "es",

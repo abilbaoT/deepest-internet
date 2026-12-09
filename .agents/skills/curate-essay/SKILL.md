@@ -37,7 +37,7 @@ Añade en la cabecera de metadatos del `.md` una línea `- **Estado Editorial / 
 Una vez guardado el `.md` revisado, ejecuta el compilador editorial:
 
 ```powershell
-C:\Python314\python.exe publish.py "<ruta-al-archivo.md>"
+python publish.py "<ruta-al-archivo.md>"
 ```
 
 Esto generará en la carpeta `published/`:

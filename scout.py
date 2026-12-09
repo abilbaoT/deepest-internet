@@ -25,7 +25,7 @@ WAYBACK_AVAILABLE_URL = "https://archive.org/wayback/available"
 GTX_TRANSLATE_URL = "https://clients5.google.com/translate_a/t"
 
 USER_AGENT = (
-    "DeepestInternetScout/0.5 (+https://github.com/abilbao1/deepest-internet)"
+    "DeepestInternetScout/0.6 (+https://github.com/abilbaoT/deepest-internet)"
 )
 
 # --- Parámetros de Filtrado (Fase 2) ---
@@ -767,7 +767,7 @@ def process_seed(
   print(f"\n============================================================")
   if is_chained_mode:
     print(
-        f"=== [FASE 5] Semilla '{seed}' ya explorada -> TIRANDO DEL HILO + TRADUCCIÓN ==="
+        f"=== Semilla '{seed}' ya explorada -> TIRANDO DEL HILO + TRADUCCIÓN ==="
     )
     print(f"============================================================")
     candidates = pending_links[:count]
@@ -778,7 +778,7 @@ def process_seed(
     )
   else:
     print(
-        f"=== [FASE 5] Explorando y traduciendo semilla: '{seed}' ==="
+        f"=== Explorando y traduciendo semilla: '{seed}' ==="
     )
     print(f"============================================================")
     engine, raw_results = search_small_web(seed, count=count)
@@ -881,7 +881,7 @@ def process_seed(
 def parse_args() -> argparse.Namespace:
   parser = argparse.ArgumentParser(
       description=(
-          "Explorador y traductor filosófico de anomalías de la old-web (Fase 5)"
+          "Explorador y traductor filosófico de textos en la old-web"
       )
   )
   parser.add_argument(
